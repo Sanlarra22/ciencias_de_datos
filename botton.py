@@ -1,4 +1,4 @@
-myname = st.text_input('name :')
+import streamlit as st
 
 if st.button('Search'):
-st.write(f"search name : {myname}")
+ st.write("Has presionado el boton Search")
