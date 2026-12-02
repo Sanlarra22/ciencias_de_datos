@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciencias de Datos - Alvaro Eli Sanchez Larrazábal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b, #0284c7);
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        .card {
+            background-color: #1e293b;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #38bdf8;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-top: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ciencias de Datos</h1>
+        <p>Alvaro Eli Sanchez Larrazábal | Ingeniería en Software - Universidad Veracruzana</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Acerca del Proyecto</h2>
+            <p>Repositorio dedicado a prácticas, análisis exploratorio de datos, modelos estadísticos y visualización de información.</p>
+        </section>
+
+        <section class="card">
+            <h2>Contenido y Prácticas</h2>
+            <ul>
+                <li><strong>Módulo 1:</strong> Recolección y limpieza de datos</li>
+                <li><strong>Módulo 2:</strong> Estadística descriptiva y visualización</li>
+                <li><strong>Módulo 3:</strong> Análisis predictivo</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Sanlarra22 &copy; 2026</p>
+    </footer>
+</body>
+</html>
